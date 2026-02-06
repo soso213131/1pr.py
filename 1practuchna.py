@@ -14,7 +14,6 @@ class Student(Ludstvo):
     def __init__(self, imya, vik, navchalniy_zaklad):
         super().__init__(imya, vik)
         self.__navchalniy_zaklad = navchalniy_zaklad  # приватний атрибут
-w
     # Поліморфізм (перевизначення методу)
     def diyalnist(self):
         return "Студент навчається в університеті"
